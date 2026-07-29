@@ -1,0 +1,25 @@
+{
+  "waitSeconds": 10,
+  "installations": [
+    {
+      "name": "Niagara 4.15.2.38",
+      "path": "C:\\Niagara\\Niagara-4.15.2.38"
+    },
+    {
+      "name": "Niagara 4.14.0.162",
+      "path": "C:\\Niagara\\Niagara-4.14.0.162"
+    },
+    {
+      "name": "OptimizerSupervisor N4.15.1.16",
+      "path": "C:\\Honeywell\\OptimizerSupervisor-N4.15.1.16"
+    },
+    {
+      "name": "OptimizerSupervisor N4.14.0.162",
+      "path": "C:\\Honeywell\\OptimizerSupervisor-N4.14.0.162"
+    },
+    {
+      "name": "OptimizerSupervisor N4.13.3.48",
+      "path": "C:\\Honeywell\\OptimizerSupervisor-N4.13.3.48"
+    }
+  ]
+}
