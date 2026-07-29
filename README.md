@@ -6,6 +6,8 @@
 
 Built with **PowerShell 5.1 + WinForms**. Supports multiple Niagara 4, Niagara 5, and Optimizer Supervisor installations without manually changing terminals or service paths.
 
+<img src="app.png" alt="Niagara Switch with multiple Niagara installations and Host ID reader" width="900">
+
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?logo=windows&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5.1-5391fe?logo=powershell&logoColor=white)
 [![Release](https://img.shields.io/github/v/release/zEhmsy/NiagaraSwitch?color=brightgreen)](https://github.com/zEhmsy/NiagaraSwitch/releases/latest)
